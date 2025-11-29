@@ -1,0 +1,23 @@
+# Node
+node_modules/
+
+# Build output
+web/build/
+web/dist/
+
+# Environment
+.env
+
+# Docker
+*.log
+
+# Database data (do not commit)
+data/mongo/
+data/redis/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+*.swp
